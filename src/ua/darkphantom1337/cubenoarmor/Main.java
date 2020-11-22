@@ -1,3 +1,8 @@
+/*
+ * @Author DarkPhantom1337
+ * @Version 1.0.3
+ * @Country UA
+ */
 package ua.darkphantom1337.cubenoarmor;
 
 import org.bukkit.Bukkit;
@@ -37,7 +42,7 @@ public class Main extends JavaPlugin {
 					if (p.getInventory().getArmorContents().length >= 1)
 						handleInventory(p);
 			}
-		}.runTaskTimer(this, 20, 20 * 10);
+		}.runTaskTimer(this, 20, 20 * 1);
 	}
 
 	public void handleInventory(Player p) {
@@ -45,9 +50,7 @@ public class Main extends JavaPlugin {
 		Integer i = 0;
 		for (ItemStack armor : armors) {
 			if (armor != null && armor.getType() != Material.AIR) {
-				getLogger().info(armor.getType().toString());
 				if (cfg.getBlockedArmor().contains(armor.getType().toString())) {
-					getLogger().info(armor.getType().toString() + "Contains");
 					armors[i] = new ItemStack(Material.AIR);
 					p.getInventory().setArmorContents(armors);
 					p.getInventory().addItem(armor);

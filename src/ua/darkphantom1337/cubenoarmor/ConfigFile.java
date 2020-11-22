@@ -1,3 +1,8 @@
+/*
+ * @Author DarkPhantom1337
+ * @Version 1.0.3
+ * @Country UA
+ */
 package ua.darkphantom1337.cubenoarmor;
 
 import java.io.File;
